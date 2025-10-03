@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TETRIzzzz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+      <h1>TETRIzzzz</h1>
+      <button id="playBtn">Play</button>
+      <button id="instructionsBtn">Instructions</button>
+      <button id="highscoreBtn">High Score</button>
+    </div>
+
+    <!-- Instructions Overlay -->
+    <div id="instructions-screen" class="hidden">
+      <h2>How to Play</h2>
+      <p>
+        Desktop Controls:<br>
+        A = Left, D = Right, S = Down, W / Space = Rotate
+      </p>
+      <p>
+        Mobile Controls:<br>
+        Swipe Left/Right = Move<br>
+        Swipe Down = Drop<br>
+        Tap = Rotate
+      </p>
+      <button id="backInstructionsBtn">Back</button>
+    </div>
+
+    <!-- Highscore Overlay -->
+    <div id="highscore-screen" class="hidden">
+      <h2>High Score</h2>
+      <p id="highscoreValue">0</p>
+      <button id="backHighscoreBtn">Back</button>
+    </div>
+
+    <!-- Game UI -->
+    <div id="game-ui" class="hidden">
+      <header>
+        <h1>TETRIzzzz</h1>
+        <div class="controls-row">
+          <button id="pauseBtn">Pause</button>
+          <div id="score">Score: 0</div>
+          <button id="musicBtn">Mute Music</button>
+        </div>
+      </header>
+
+      <main>
+        <div id="game-section">
+          <!-- Left GIF -->
+          <div id="left-gif">
+            <img src="https://media1.tenor.com/m/d7ibtS6MLQgAAAAd/dancing-kid.gif" alt="Left GIF" />
+          </div>
+
+          <!-- Tetris canvas -->
+          <canvas id="game" width="180" height="360"></canvas>
+
+          <!-- Sidebar -->
+          <div id="sidebar">
+            <div class="next-label">Next</div>
+            <canvas id="preview" width="80" height="80"></canvas>
+
+            <!-- Game Over -->
+            <div id="gameOver" class="hidden">
+              <p>Game Over</p>
+              <button id="restartBtn">Restart</button>
+            </div>
+          </div>
+
+          <!-- Right GIF -->
+          <div id="right-gif">
+            <img src="https://media1.tenor.com/m/HmpiQTrHTvkAAAAC/chillin-dancing.gif" alt="Right GIF" />
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
